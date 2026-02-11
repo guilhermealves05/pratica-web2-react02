@@ -1,73 +1,41 @@
-# React + TypeScript + Vite
+# Prática React 02 - Consumo de APIs e Roteamento
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é a continuação da Prática 01 da disciplina de **Programação Web II**, focado na implementação de roteamento com React Router DOM e consumo de API simulada (JSON Server) para cadastro e visualização de veículos.
 
-Currently, two official plugins are available:
+## 👨‍🎓 Alunos
+* **Guilherme Alves dos Santos**
+* **Paulo Cosmo da Silva Clarentino**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Listagem de Veículos:** Exibição dinâmica dos veículos cadastrados na API.
+* **Cadastro de Veículos:** Formulário para inserção de novos anúncios via método POST.
+* **Detalhes do Anúncio:** Rota dinâmica (`/anuncio/:id`) para visualização completa das informações do veículo.
+* **Navegação SPA:** Uso do `react-router-dom` para navegação sem recarregamento da página.
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologias Utilizadas
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* [React](https://react.dev/) (Vite)
+* [TypeScript](https://www.typescriptlang.org/)
+* [React Router DOM](https://reactrouter.com/)
+* [JSON Server](https://github.com/typicode/json-server) (Fake API)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 📦 Como Rodar o Projeto
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Este projeto necessita de **dois terminais** rodando simultaneamente (um para o Frontend e outro para o Backend).
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 1. Clonar e Instalar Dependências
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+```bash
+# Clone o repositório
+git clone <https://github.com/guilhermealves05/pratica-web2-react02.git>
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+# Entre na pasta do projeto
+cd pratica-react-02
+
+# Instale as dependências
+npm install
