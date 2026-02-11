@@ -1,0 +1,24 @@
+{
+  "veiculos": [
+    {
+      "id": "1",
+      "titulo": "Fiat Uno com Escada",
+      "descricao": "Velocidade da luz.",
+      "preco": 15000,
+      "ano": 2010,
+      "km": 150000,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_789238-MLB45657386789_042021-O.webp",
+      "contato": "(85) 99999-9999"
+    },
+    {
+      "id": "c306",
+      "titulo": "fusca",
+      "descricao": "carro antigo",
+      "preco": "100000",
+      "ano": "2000",
+      "km": "100000",
+      "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/01/Dia-Nacional-do-Fusca-celebra-historia-do-modelo-no-Brasil-7.jpeg?w=1200&h=1200&crop=1",
+      "contato": "8800800080"
+    }
+  ]
+}
